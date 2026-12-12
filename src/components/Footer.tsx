@@ -40,7 +40,7 @@ export const Footer: React.FC = () => {
                 <a href="#habitos" className="hover:text-brand-accent transition-colors">Dicas Práticas</a>
               </li>
               <li>
-                <a href="#depoimentos" className="hover:text-brand-accent transition-colors">Depoimentos</a>
+                <a href="https://saudesemsegredosje.blogspot.com/" className="hover:text-brand-accent transition-colors">Ler o blog</a>
               </li>
             </ul>
           </div>
@@ -52,7 +52,7 @@ export const Footer: React.FC = () => {
             <div className="space-y-2.5">
               <div className="flex items-center gap-2 bg-brand-medium/30 p-2.5 rounded-lg border border-brand-primary/20">
                 <ShieldCheck className="w-4 h-4 text-brand-accent" />
-                <span>Compra protegida com criptografia SSL avançada.</span>
+                <span>Pagamento processado pela Cakto.</span>
               </div>
               <div className="flex items-center gap-2 bg-brand-medium/30 p-2.5 rounded-lg border border-brand-primary/20">
                 <Heart className="w-4 h-4 text-red-400 stroke-red-400" />

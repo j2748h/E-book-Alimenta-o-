@@ -93,7 +93,7 @@ export const Benefits: React.FC = () => {
               Pronto para economizar enquanto ganha saúde?
             </h4>
             <p className="text-xs sm:text-sm text-emerald-150/90 leading-relaxed font-sans">
-              O investimento promocional de apenas <strong className="text-white bg-white/10 px-2 py-0.5 rounded-md">R$ 22,89</strong> (de <span className="line-through opacity-80">R$ 47,99</span>) se paga logo no primeiro carrinho de feira inteligente!
+              Use as ideias do guia para organizar a rotina e planejar suas compras. Os gastos variam conforme as escolhas de cada família.
             </p>
           </div>
 

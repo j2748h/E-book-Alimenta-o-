@@ -1,10 +1,10 @@
 import React, { useState, useEffect } from "react";
-import { usePayment } from "./PaymentContext";
-import { ShoppingCart, Star } from "lucide-react";
+import { getCheckoutUrl } from "../checkout";
+import { ShoppingCart } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 
 export const StickyButton: React.FC = () => {
-  const { triggerPurchase } = usePayment();
+
   const [isVisible, setIsVisible] = useState(false);
 
   useEffect(() => {
@@ -36,26 +36,20 @@ export const StickyButton: React.FC = () => {
           <div className="flex flex-col">
             <div className="flex items-center gap-1">
               <span className="text-[10px] uppercase tracking-wider font-extrabold text-brand-primary">E-book</span>
-              <div className="flex text-amber-400">
-                {[...Array(3)].map((_, i) => (
-                  <Star key={i} className="w-2.5 h-2.5 fill-amber-300 text-amber-300" />
-                ))}
-              </div>
             </div>
             
             <div className="flex flex-col mt-0.5">
-              <span className="text-[9px] text-gray-400 line-through leading-none">R$ 47,99</span>
+              <span className="text-[9px] text-gray-500 leading-none">Preço-base</span>
               <div className="flex items-baseline gap-0.5 leading-none mt-0.5">
                 <span className="text-[10px] font-bold text-gray-500">R$</span>
-                <span className="text-xl font-display font-black text-brand-dark tracking-tight">22,89</span>
-                <span className="text-[9px] text-emerald-600 font-extrabold ml-1 font-sans">52% OFF</span>
+                <span className="text-xl font-display font-black text-brand-dark tracking-tight">22,90</span>
               </div>
             </div>
           </div>
 
-          {/* Right: Direct Hoopay Purchase Button */}
+          {/* Right: Checkout */}
           <a
-            href="https://p.hoopay.com.br/v/313034586501248"
+            href={getCheckoutUrl("rodape_celular")}
             target="_blank"
             rel="noopener noreferrer"
             className="flex-1 bg-brand-primary active:bg-brand-medium text-white px-5 py-3 rounded-xl text-xs font-black tracking-tight transition-all flex items-center justify-center gap-1.5 shadow-md shadow-brand-primary/20 cursor-pointer text-center"

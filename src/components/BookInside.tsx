@@ -127,7 +127,7 @@ export const BookInside: React.FC = () => {
               
               <div className="text-xs text-emerald-100/80 leading-relaxed space-y-3 font-normal">
                 <p>
-                  Este guia não foi escrito por acadêmicos distantes da realidade ou influenciadores ricos. Ele foi construído no fogo cruzado da necessidade real: criado por quem <strong>pesava 158 kg</strong>, que não tinha dinheiro para nutricionistas de grife ou produtos fit importados.
+                  Um guia educativo voltado a refeições do dia a dia, planejamento e hábitos, com exemplos que você pode adaptar à sua rotina.
                 </p>
                 <p>
                   Cada dica, combinação de alimentos baratos de feira e estratégias de saciedade foram testadas exaustivamente na própria cozinha, trazendo resultados reais na perda de peso do autor e na melhora drástica de exames médicos de seus pais.
@@ -140,7 +140,7 @@ export const BookInside: React.FC = () => {
                   Garantia de Qualidade Extensiva:
                 </p>
                 <p className="text-[11px] text-emerald-100/70 leading-normal">
-                  Garantimos que o conteúdo deste guia pode ser aplicado no primeiro dia útil após a compra. Se você não economizar nas primeiras compras com nossa lista econômica, peça seu dinheiro de volta em até 7 dias.
+                  O acesso ao PDF é liberado após a aprovação do pagamento. A compra tem garantia de 7 dias.
                 </p>
               </div>
 

@@ -18,18 +18,17 @@ import {
   CheckCircle
 } from "lucide-react";
 import { motion } from "motion/react";
-import { usePayment } from "./PaymentContext";
+import { getCheckoutUrl } from "../checkout";
 
 export const WhatYouReceive: React.FC = () => {
-  const { triggerPurchase } = usePayment();
 
   const items = [
     {
       id: "ebook",
       icon: <BookOpen className="w-6 h-6 text-brand-primary" />,
       tag: "Guia Principal",
-      title: 'E-book Completo "Alimentação Inteligente"',
-      desc: "Aprenda a melhorar sua alimentação sem dietas caras, utilizando alimentos simples, acessíveis e presentes na realidade das famílias brasileiras.",
+       title: "PDF de 114 páginas",
+       desc: "Edição ampliada de dezembro de 2026, pronta para ler no celular, tablet ou computador.",
       emoji: "📖",
       bgColor: "bg-emerald-50",
       borderColor: "border-brand-primary/10"
@@ -45,104 +44,14 @@ export const WhatYouReceive: React.FC = () => {
       borderColor: "border-teal-500/10"
     },
     {
-      id: "economic-guide",
-      icon: <Utensils className="w-6 h-6 text-brand-primary" />,
-      tag: "Nutrição Econômica",
-      title: "Guia de Alimentação Econômica",
-      desc: "Descubra como montar refeições equilibradas, nutritivas e econômicas utilizando ingredientes fáceis de encontrar e muito baratos.",
-      emoji: "🥗",
-      bgColor: "bg-green-50",
-      borderColor: "border-green-500/10"
+      id: "recipes", icon: <Utensils className="w-6 h-6 text-brand-primary" />, tag: "Receitas",
+      title: "30 receitas", desc: "Ideias para variar refeições com ingredientes do dia a dia.",
+      emoji: "🥗", bgColor: "bg-green-50", borderColor: "border-green-500/10"
     },
     {
-      id: "workouts",
-      icon: <Dumbbell className="w-6 h-6 text-amber-600" />,
-      tag: "Atividade Física",
-      title: "10 Exercícios Simples Para Fazer em Casa",
-      desc: "Treinos rápidos, práticos e fáceis guiados detalhadamente para quem tem pouco tempo ou não deseja pagar mensalidade de academia.",
-      emoji: "🏃",
-      bgColor: "bg-amber-50",
-      borderColor: "border-amber-500/10"
-    },
-    {
-      id: "sleep",
-      icon: <Moon className="w-6 h-6 text-indigo-600" />,
-      tag: "Foco & Energia",
-      title: "Método para Dormir Melhor e Recuperar Energia",
-      desc: "Aprenda técnicas práticas testadas para melhorar a qualidade do sono profundo, acordar com mais disposição e regular seus hormônios.",
-      emoji: "😴",
-      bgColor: "bg-indigo-50/60",
-      borderColor: "border-indigo-500/10"
-    },
-    {
-      id: "grocery-list",
-      icon: <ShoppingCart className="w-6 h-6 text-brand-primary" />,
-      tag: "Mercado Inteligente",
-      title: "Lista Inteligente de Compras Econômicas",
-      desc: "Saiba exatamente quais alimentos comprar nas safras certas para economizar muito sem abrir mão do valor e da qualidade nutricional.",
-      emoji: "🛒",
-      bgColor: "bg-emerald-50",
-      borderColor: "border-brand-primary/10"
-    },
-    {
-      id: "emotional-hunger",
-      icon: <Brain className="w-6 h-6 text-rose-600" />,
-      tag: "Mente Saudável",
-      title: "Estratégias Para Controlar a Fome Emocional",
-      desc: "Aprenda a diferenciar com clareza a fome física da ansiedade alimentar, evitando decisões impulsivas e descontroles na rotina.",
-      emoji: "🧠",
-      bgColor: "bg-rose-50",
-      borderColor: "border-rose-500/10"
-    },
-    {
-      id: "satiety-table",
-      icon: <Zap className="w-6 h-6 text-amber-500" />,
-      tag: "Saciedade Prolongada",
-      title: "Tabela de Alimentos de Alta Saciedade",
-      desc: "Conheça alimentos simples e super baratos do dia a dia brasileiro que ajudam você a se sentir saciado por muito mais tempo.",
-      emoji: "🍎",
-      bgColor: "bg-amber-50/80",
-      borderColor: "border-amber-500/10"
-    },
-    {
-      id: "organization",
-      icon: <Lightbulb className="w-6 h-6 text-brand-primary" />,
-      tag: "Produtividade",
-      title: "Dicas Práticas de Organização Alimentar",
-      desc: "Métodos simples para planejar refeições da semana, armazenar alimentos de forma ideal, reduzir o desperdício doméstico e economizar tempo.",
-      emoji: "💡",
-      bgColor: "bg-green-50",
-      borderColor: "border-green-500/10"
-    },
-    {
-      id: "lifetime",
-      icon: <InfinityIcon className="w-6 h-6 text-teal-600" />,
-      tag: "Acesso Seguro",
-      title: "Acesso Vitalício Para Sempre",
-      desc: "Adquira uma única vez e consulte o material completo quando e onde quiser, diretamente pelo seu celular, tablet ou computador.",
-      emoji: "♻️",
-      bgColor: "bg-teal-50",
-      borderColor: "border-teal-500/10"
-    },
-    {
-      id: "updates",
-      icon: <RefreshCw className="w-6 h-6 text-brand-primary" />,
-      tag: "Evolução Contínua",
-      title: "Atualizações Futuras Gratuitas",
-      desc: "Sempre que novas melhorias, tabelas de safras orçamentárias ou bônus forem adicionados, você receberá tudo gratuitamente sem taxas extras.",
-      emoji: "🔄",
-      bgColor: "bg-emerald-50",
-      borderColor: "border-brand-primary/10"
-    },
-    {
-      id: "bonus",
-      icon: <Gift className="w-6 h-6 text-rose-500" />,
-      tag: "Super Dinheiro de Volta",
-      title: "Bônus Extra: Guia de Cashback & Economia",
-      desc: "Descubra segredos práticos do nosso e-book para economizar ainda mais na feira aplicando o cashback Méliuz de forma inteligente.",
-      emoji: "🎁",
-      bgColor: "bg-rose-50/70",
-      borderColor: "border-rose-500/10"
+      id: "workouts", icon: <Dumbbell className="w-6 h-6 text-amber-600" />, tag: "Movimento",
+      title: "20 exercícios", desc: "Sugestões educativas para consultar no seu ritmo.",
+      emoji: "🏃", bgColor: "bg-amber-50", borderColor: "border-amber-500/10"
     }
   ];
 
@@ -164,10 +73,10 @@ export const WhatYouReceive: React.FC = () => {
             <span>Entrega imediata e segura</span>
           </span>
           <h2 className="font-display font-black text-3xl sm:text-4xl md:text-5xl text-brand-dark tracking-tight mt-4">
-            O que você recebe imediatamente após a compra
+            O que você recebe após a aprovação do pagamento
           </h2>
           <p className="text-sm md:text-base text-gray-500 mt-4 font-sans max-w-xl mx-auto leading-relaxed">
-            Tenha acesso imediato em seu e-mail ao material didático mais prático do mercado, desenhado para caber na sua rotina e no bolso.
+            O PDF é liberado após a aprovação do pagamento.
           </p>
         </div>
 
@@ -234,15 +143,15 @@ export const WhatYouReceive: React.FC = () => {
               <div className="lg:col-span-7 space-y-4 text-center lg:text-left">
                 <div className="inline-flex items-center gap-2 px-3.5 py-1 bg-brand-primary/40 border border-brand-primary/25 rounded-full text-brand-accent text-[11px] font-black uppercase tracking-wider select-none leading-none">
                   <ShieldCheck className="w-3.5 h-3.5" />
-                  <span>Compra 100% Protegida</span>
+                   <span>Pagamento na Cakto</span>
                 </div>
                 
                 <h3 className="font-display font-black text-2xl sm:text-3.5xl text-white tracking-tight leading-none">
-                  💚 Tudo isso por apenas <span className="text-brand-accent text-3xl sm:text-4xl block sm:inline mt-1 sm:mt-0">R$ 22,89</span>
+                   Preço-base: <span className="text-brand-accent text-3xl sm:text-4xl">R$ 22,90</span>
                 </h3>
                 
                 <p className="text-xs sm:text-sm text-emerald-150/90 leading-relaxed font-medium">
-                  Um investimento menor do que muitos pedidos de delivery e que pode ajudar você e sua família a economizar de verdade durante anos!
+                   A Cakto mostra a taxa, o desconto no Pix e o valor final antes de pagar.
                 </p>
 
                 {/* Warranty Notice Ribbon */}
@@ -256,17 +165,15 @@ export const WhatYouReceive: React.FC = () => {
 
               {/* Interactive Big Button Column */}
               <div className="lg:col-span-5 flex flex-col items-center justify-center space-y-4">
-                <button
-                  onClick={triggerPurchase}
-                  className="w-full bg-brand-accent hover:bg-yellow-400 text-brand-dark py-4 sm:py-5 px-6 rounded-2xl text-xs sm:text-sm font-black transition-all shadow-lg hover:shadow-brand-accent/20 active:scale-97 flex items-center justify-center gap-2 group cursor-pointer uppercase tracking-wider relative overflow-hidden"
-                  id="receive-block-buy-button"
-                >
-                  <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:animate-[shimmer_1.5s_infinite] pointer-events-none"></div>
-                  <span>Quero Garantir Tudo Agora</span>
-                  <ArrowRight className="w-4.5 h-4.5 text-brand-dark group-hover:translate-x-1 transition-transform stroke-3" />
-                </button>
+                 <a
+                   href={getCheckoutUrl("conteudo")}
+                   className="w-full bg-brand-accent hover:bg-yellow-400 text-brand-dark py-4 sm:py-5 px-6 rounded-2xl text-xs sm:text-sm font-black transition-all shadow-lg flex items-center justify-center gap-2 text-center uppercase"
+                   id="receive-block-buy-button"
+                 >
+                   Comprar o e-book na Cakto <ArrowRight className="w-4.5 h-4.5" />
+                 </a>
                 <span className="text-[10px] text-emerald-200/70 uppercase tracking-widest font-black select-none">
-                  Download PDF Imediato • Sem mensalidades
+                   PDF após aprovação do pagamento
                 </span>
               </div>
 

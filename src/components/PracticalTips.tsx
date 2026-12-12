@@ -132,7 +132,7 @@ export const PracticalTips: React.FC = () => {
           <div>
             <p className="font-black text-lg text-amber-800 font-display tracking-tight leading-none">Você sabia?</p>
             <p className="text-amber-900 leading-relaxed mt-2 text-xs sm:text-[13px] font-medium opacity-90">
-              Cerca de 70% dos fracassos em rotinas de hábitos ocorrem devido à fadiga por complicação — ou seja, tentar mudar tudo de uma vez com soluções caras. Nosso e-book foca em simplificar ao extremo para garantir constância desde o primeiro dia.
+              O guia traz exemplos para você experimentar um ajuste de cada vez, no ritmo da sua rotina.
             </p>
           </div>
         </div>
