@@ -1,5 +1,5 @@
-const checkoutSources = new Set(["tiktok", "instagram", "blogger", "whatsapp"]);
-const checkoutMediums = new Set(["organic_social", "referral", "organic"]);
+const checkoutSources = new Set(["tiktok", "instagram", "blogger", "blog_vercel", "whatsapp"]);
+const checkoutMediums = new Set(["organic_social", "referral", "organic", "owned_content"]);
 const checkoutCampaign = "sss_30dias_dez2026";
 const checkoutPlacements = new Set(["cabecalho","topo","conteudo","oferta","rodape_celular"]);
 
