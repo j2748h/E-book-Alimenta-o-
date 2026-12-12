@@ -130,14 +130,14 @@ export const BookInside: React.FC = () => {
                   Um guia educativo voltado a refeições do dia a dia, planejamento e hábitos, com exemplos que você pode adaptar à sua rotina.
                 </p>
                 <p>
-                  Cada dica, combinação de alimentos baratos de feira e estratégias de saciedade foram testadas exaustivamente na própria cozinha, trazendo resultados reais na perda de peso do autor e na melhora drástica de exames médicos de seus pais.
+                  Os exemplos foram organizados para facilitar a leitura e a consulta.
                 </p>
               </div>
 
               <div className="p-4 bg-brand-medium/50 rounded-2xl border border-brand-primary/30 space-y-3">
                 <p className="text-xs font-bold text-white flex items-center gap-1.5">
                   <ShieldCheck className="w-4 h-4 text-brand-accent" />
-                  Garantia de Qualidade Extensiva:
+                  Entrega e garantia:
                 </p>
                 <p className="text-[11px] text-emerald-100/70 leading-normal">
                   O acesso ao PDF é liberado após a aprovação do pagamento. A compra tem garantia de 7 dias.
@@ -146,7 +146,7 @@ export const BookInside: React.FC = () => {
 
               <div className="pt-2 flex items-center justify-between border-t border-white/10 text-xs">
                 <span className="text-gray-400">Páginas de leitura fáceis</span>
-                <span className="font-bold text-brand-accent">Acesso vitalício</span>
+                <span className="font-bold text-brand-accent">Formato PDF</span>
               </div>
             </div>
 

@@ -46,14 +46,14 @@ export const benefitsData: Benefit[] = [
   },
   {
     id: "boost-energy",
-    title: "Melhore sua disposição",
-    description: "Diga adeus à fadiga constante controlando picos de glicemia com alimentos que liberam energia aos poucos.",
+    title: "Organize sua rotina",
+    description: "Encontre ideias de refeições para horários e rotinas diferentes.",
     iconName: "Zap",
   },
   {
     id: "sleep-well",
-    title: "Durma melhor e recupere o corpo",
-    description: "Compreenda a forte ligação entre o relógio biológico intestinal e o sono profundo restaurador de alta qualidade.",
+    title: "Rotina de descanso",
+    description: "Leia sobre hábitos de descanso e como pensar em sua rotina noturna.",
     iconName: "Moon",
   },
   {
@@ -77,16 +77,16 @@ export const chaptersData: Chapter[] = [
     description: "Aprenda a focar no que realmente importa: comida de verdade que custa pouco e nutre muito.",
     details: [
       "Substitutos baratos para superalimentos caros da moda.",
-      "Como montar um prato nutricionalmente perfeito com arroz, feijão e vegetais.",
+      "Como montar um prato variado com arroz, feijão e vegetais.",
       "Guia prático das proteínas acessíveis (ovos, cortes magros e vegetais)."
     ],
   },
   {
     id: 2,
     title: "Exercícios simples para fazer em casa",
-    description: "Ative seu metabolismo sem precisar pagar mensalidades caras de academia.",
+    description: "Confira exemplos de exercícios para fazer em casa.",
     details: [
-      "Treinos de peso corporal de 15 minutos adaptáveis para qualquer idade.",
+      "Sugestões de exercícios com o peso do corpo.",
       "A importância do movimento diário e como implementá-lo sem sofrimento.",
       "Como treinar flexibilidade e força usando a estrutura do seu lar."
     ],
@@ -94,11 +94,11 @@ export const chaptersData: Chapter[] = [
   {
     id: 3,
     title: "Sono de qualidade e recuperação",
-    description: "Aprenda a reidratar seu cérebro e restaurar suas células todas as noites.",
+    description: "Ideias para organizar o horário e o ambiente de descanso.",
     details: [
       "Higiene do sono passo a passo para um descanso profundo.",
       "Chás e alimentos calmantes recomendados antes de deitar.",
-      "Como o sono desregulado ativa hormônios do apetite e gera ganho de peso."
+      "Uma reflexão sobre sono e hábitos alimentares."
     ],
   },
   {
@@ -107,14 +107,14 @@ export const chaptersData: Chapter[] = [
     description: "Aprenda a diferenciar a fome real da necessidade de conforto psíquico.",
     details: [
       "Técnicas de respiração e mindfulness para desarmar a ansiedade.",
-      "Gatilhos comuns que nos fazem assaltar a geladeira e como superá-los.",
+      "Exemplos de situações que influenciam as escolhas alimentares.",
       "Substituições inteligentes para as fissuras de doces e salgados."
     ],
   },
   {
     id: 5,
     title: "Plano de 30 dias para criar hábitos",
-    description: "Um cronograma de pequenas vitórias diárias para reprogramar sua rotina de vez.",
+    description: "Um roteiro de 30 dias com sugestões para sua rotina.",
     details: [
       "Metas semanais graduais e fáceis de bater.",
       "Rastreador visual de constância para manter você no rumo certo.",
@@ -137,7 +137,7 @@ export const practicalTipsData: PracticalTip[] = [
   {
     id: "water",
     title: "Beba mais água ao longo do dia",
-    description: "Mantenha uma garrafa sempre visível no trabalho. A desidratação leve é frequentemente confundida com fome e causa cansaço extremo.",
+    description: "Se for útil para você, deixe uma garrafa de água por perto nos momentos mais corridos do dia.",
     badge: "Hidratação",
     emoji: "💧",
     imageUrl: "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&q=80&w=600",
@@ -145,7 +145,7 @@ export const practicalTipsData: PracticalTip[] = [
   {
     id: "chew",
     title: "Mastigue devagar",
-    description: "Sua saciedade demora cerca de 20 minutos para sinalizar ao cérebro. Saboreie cada garfada e facilite a digestão natural.",
+    description: "Quando puder, faça a refeição com calma e preste atenção aos sabores e às texturas.",
     badge: "Presença",
     emoji: "🍽️",
     imageUrl: "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&q=80&w=600",
@@ -153,7 +153,7 @@ export const practicalTipsData: PracticalTip[] = [
   {
     id: "movement",
     title: "Inclua caminhadas e movimentos",
-    description: "Suba escadas, faça pausas ativas a cada hora e caminhe após as refeições. Dez minutos diários contam muito para o coração.",
+    description: "Considere pausas para se movimentar de uma forma que seja confortável e adequada para você.",
     badge: "Atividade",
     emoji: "🚶",
     imageUrl: "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&q=80&w=600",
@@ -161,7 +161,7 @@ export const practicalTipsData: PracticalTip[] = [
   {
     id: "sleep",
     title: "Durma melhor para ter energia",
-    description: "Desligue telas 1 hora antes de dormir. O sono regula os hormônios Grelina e Leptina, fundamentais para controlar a compulsão alimentar.",
+    description: "Reserve um momento tranquilo antes de dormir se isso fizer sentido para sua rotina.",
     badge: "Descanso",
     emoji: "🌙",
     imageUrl: "https://images.unsplash.com/photo-1511295742364-92767fa62d9f?auto=format&fit=crop&q=80&w=600",

@@ -73,8 +73,8 @@ export const Footer: React.FC = () => {
           </div>
           
           <p className="text-center md:text-left">
-            Este site é um modelo virtual de vendas customizável de alta taxa de conversão desenvolvido e calibrado para as regras do programa nacional de afiliados e infoprodutores do Brasil. Os resultados individuais de emagrecimento ou bem-estar podem variar sensivelmente com base nos fatores metabólicos, disciplina pessoal e histórico de saúde de cada usuário.
-          </p>
+            Este é um material educativo. Não promete emagrecimento nem resultados individuais de saúde.
+            </p>
 
           <div className="pt-4 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-4 text-zinc-500 text-[10px]">
             <p>© {new Date().getFullYear()} Alimentação Inteligente. Todos os direitos reservados. Feito com amor.</p>

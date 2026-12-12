@@ -70,7 +70,7 @@ export const WhatYouReceive: React.FC = () => {
         <div className="text-center max-w-3xl mx-auto mb-16 md:mb-24">
           <span className="text-xs uppercase font-extrabold tracking-widest text-brand-primary bg-brand-tint px-4 py-1.5 rounded-full select-none border border-brand-primary/10 inline-flex items-center gap-1.5 shadow-2xs">
             <Gift className="w-3.5 h-3.5 text-brand-accent fill-brand-accent" />
-            <span>Entrega imediata e segura</span>
+            <span>Entrega digital</span>
           </span>
           <h2 className="font-display font-black text-3xl sm:text-4xl md:text-5xl text-brand-dark tracking-tight mt-4">
             O que você recebe após a aprovação do pagamento
@@ -188,7 +188,7 @@ export const WhatYouReceive: React.FC = () => {
         <div className="w-full border-t border-dashed border-emerald-500/10 relative">
           <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 bg-white px-4 py-1.5 rounded-full border border-emerald-500/15 flex items-center gap-1.5 text-[#0c6946] text-[10px] font-black uppercase tracking-widest shadow-2xs">
             <span>💚</span>
-            <span>Uma História Real de Superação</span>
+            <span>Edição ampliada</span>
           </div>
         </div>
       </div>

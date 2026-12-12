@@ -35,7 +35,7 @@ export const Benefits: React.FC = () => {
         {/* Section Heading */}
         <div className="text-center max-w-3xl mx-auto mb-12 md:mb-16">
           <span className="text-xs uppercase font-extrabold tracking-widest text-brand-primary bg-brand-tint px-3 py-1.5 rounded-full select-none">
-            Transformação Garantida
+            Ideias para sua rotina
           </span>
           <h2 className="font-display font-black text-3xl sm:text-4xl md:text-5xl text-brand-dark tracking-tight mt-4">
             Benefícios que você vai ter
@@ -114,7 +114,7 @@ export const Benefits: React.FC = () => {
         <div className="w-full border-t border-dashed border-emerald-500/10 relative">
           <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 bg-[#f5fbf7] px-4 py-1.5 rounded-full border border-emerald-500/15 flex items-center gap-1.5 text-[#0c6946] text-[10px] font-black uppercase tracking-widest shadow-2xs">
             <span>✨</span>
-            <span>Limites & Critérios de Compra</span>
+            <span>Conteúdo educativo</span>
           </div>
         </div>
       </div>

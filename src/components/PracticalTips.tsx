@@ -65,8 +65,7 @@ export const PracticalTips: React.FC = () => {
             Pequenos hábitos, grandes resultados
           </h2>
           <p className="text-sm md:text-base text-gray-500 mt-4 font-sans max-w-xl mx-auto leading-relaxed">
-            O emagrecimento definitivo não acontece em dietas restritivas de 7 dias, mas sim 
-            na soma lógica de micro-hábitos que você consegue manter com facilidade.
+            Veja ideias para experimentar aos poucos e adaptar ao seu dia a dia.
           </p>
         </div>
 
@@ -144,7 +143,7 @@ export const PracticalTips: React.FC = () => {
         <div className="w-full border-t border-dashed border-amber-500/10 relative">
           <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 bg-white px-4 py-1.5 rounded-full border border-amber-500/15 flex items-center gap-1.5 text-[#ca8a04] text-[10px] font-black uppercase tracking-widest shadow-2xs">
             <span>✨</span>
-            <span>Opinião de Quem Já Mudou</span>
+            <span>Ideias para começar</span>
           </div>
         </div>
       </div>
