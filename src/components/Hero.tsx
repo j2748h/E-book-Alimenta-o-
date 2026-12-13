@@ -1,6 +1,6 @@
 import React from "react";
 import { getCheckoutUrl } from "../checkout";
-import { ArrowDown, Flame, ShieldAlert, Sparkles, Star, Download, Gift } from "lucide-react";
+import { ArrowDown, BookOpen, Flame, ShieldAlert, Sparkles, Star, Download, Gift } from "lucide-react";
 import { motion } from "motion/react";
 
 // Import our generated ebook cover dynamically
@@ -78,13 +78,26 @@ export const Hero: React.FC = () => {
               </a>
 
               <a
+                href="https://drive.google.com/file/d/1bc9HYTTc05lZ8lkMFsKSKkfkaruIBJGX/view"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full sm:w-auto px-6 py-4 sm:py-5 bg-white hover:bg-brand-cream text-brand-dark border border-brand-primary/35 hover:border-brand-primary font-extrabold rounded-2xl transition-colors shadow-xs text-center flex items-center justify-center gap-2 text-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-primary"
+                id="hero-free-sample"
+              >
+                <BookOpen className="h-4 w-4 shrink-0" aria-hidden="true" />
+                <span>Ver amostra gratuita (PDF)</span>
+                <span className="sr-only"> (abre em nova aba)</span>
+              </a>
+            </div>
+
+            <div className="text-center lg:text-left">
+              <a
                 href="#beneficios"
                 onClick={handleScrollToBenefits}
-                className="w-full sm:w-auto px-6 py-4 sm:py-5 bg-white hover:bg-gray-50 text-brand-dark border border-gray-200/90 hover:border-gray-300 font-extrabold rounded-2xl transition-all shadow-xs hover:shadow-sm text-center flex items-center justify-center gap-2 active:scale-95 whitespace-nowrap text-sm cursor-pointer group"
+                className="inline-flex min-h-11 items-center justify-center gap-2 font-semibold text-sm text-brand-dark underline underline-offset-4 hover:text-brand-primary"
                 id="hero-scroll-benefits"
               >
-                <span>Quero conhecer o e-book</span>
-                <ArrowDown className="w-4 h-4 text-gray-400 group-hover:translate-y-1.5 transition-all duration-300" />
+                Quero conhecer o e-book <ArrowDown className="h-4 w-4" aria-hidden="true" />
               </a>
             </div>
 
