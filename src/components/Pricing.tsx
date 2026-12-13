@@ -22,6 +22,16 @@ export const Pricing: React.FC = () => (
           Acesso após aprovação do pagamento. Garantia de 7 dias.
         </p>
       </div>
+      <aside id="recuperar-acesso" aria-labelledby="recuperar-acesso-titulo" className="mt-7 scroll-mt-24 rounded-3xl border border-brand-primary/15 bg-white p-6 text-brand-dark sm:p-8">
+        <h3 id="recuperar-acesso-titulo" className="font-display text-xl font-extrabold sm:text-2xl">Já comprou e não achou o acesso?</h3>
+        <ol className="mt-3 list-decimal space-y-2 pl-5 text-sm leading-relaxed text-brand-dark">
+          <li>Confira se o pagamento foi aprovado. Se estiver pendente, aguarde a confirmação. Se o valor já saiu da sua conta, não pague de novo antes de pedir ajuda.</li>
+          <li>Na caixa do e-mail usado na compra, procure por “Pagamento Confirmado” ou “Cakto”. Confira também o spam e a aba Promoções. Siga o link de acesso indicado na mensagem.</li>
+          <li>Se ainda não encontrou o acesso, procure o contato do produtor no e-mail de confirmação. Se digitou o e-mail errado ou não recebeu a confirmação, consulte a ajuda oficial da Cakto.</li>
+        </ol>
+        <a href="https://ajuda.cakto.com.br/pt-br/articles/49-como-acessar-o-produto-que-comprei" className="mt-3 inline-flex min-h-11 items-center font-bold text-brand-primary underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-primary">Como acessar minha compra na Cakto</a>
+        <p className="text-xs leading-relaxed text-brand-dark/80">Nunca compartilhe senhas, códigos de verificação ou dados do cartão.</p>
+      </aside>
     </div>
   </section>
 );
