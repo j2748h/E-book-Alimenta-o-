@@ -78,7 +78,7 @@ export const Hero: React.FC = () => {
               </a>
 
               <a
-                href="https://drive.google.com/file/d/1bc9HYTTc05lZ8lkMFsKSKkfkaruIBJGX/view"
+                href="/Alimentacao_Inteligente_Amostra.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto px-6 py-4 sm:py-5 bg-white hover:bg-brand-cream text-brand-dark border border-brand-primary/35 hover:border-brand-primary font-extrabold rounded-2xl transition-colors shadow-xs text-center flex items-center justify-center gap-2 text-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-primary"
