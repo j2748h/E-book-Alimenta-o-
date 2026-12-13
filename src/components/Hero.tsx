@@ -78,14 +78,14 @@ export const Hero: React.FC = () => {
               </a>
 
               <a
-                href="/Alimentacao_Inteligente_Amostra.pdf"
+                href="https://wa.me/5598989190240?text=Ol%C3%A1!%20Me%20interessei%20pelo%20projeto%20Sa%C3%BAde%20Sem%20Segredos%20e%20gostaria%20de%20receber%20uma%20amostra%20gr%C3%A1tis%20em%20PDF%20do%20e-book%20Alimenta%C3%A7%C3%A3o%20Inteligente.%20Pode%20me%20enviar%2C%20por%20favor%3F"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto px-6 py-4 sm:py-5 bg-white hover:bg-brand-cream text-brand-dark border border-brand-primary/35 hover:border-brand-primary font-extrabold rounded-2xl transition-colors shadow-xs text-center flex items-center justify-center gap-2 text-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-primary"
                 id="hero-free-sample"
               >
                 <BookOpen className="h-4 w-4 shrink-0" aria-hidden="true" />
-                <span>Ver amostra gratuita (PDF)</span>
+                <span>Pedir amostra grátis pelo WhatsApp</span>
                 <span className="sr-only"> (abre em nova aba)</span>
               </a>
             </div>
