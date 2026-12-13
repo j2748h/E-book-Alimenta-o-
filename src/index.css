@@ -5,13 +5,13 @@
   --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-display: "Outfit", sans-serif;
   
-  --color-brand-dark: #061e14; /* Deeper Emerald imperial forest green */
-  --color-brand-medium: #0c3c28; /* Polished deep majestic green */
-  --color-brand-primary: #107e54; /* Brilliant healthy vibrant jade green */
+  --color-brand-dark: #10382a; /* Deeper Emerald imperial forest green */
+  --color-brand-medium: #174b38; /* Polished deep majestic green */
+  --color-brand-primary: #14553d; /* Brilliant healthy vibrant jade green */
   --color-brand-light: #10b981; /* High-luxury mint gold complementary emerald */
-  --color-brand-accent: #e5b22d; /* Refined honey sun gold */
-  --color-brand-cream: #f6fbf8; /* Super clean light morning fog mist white */
-  --color-brand-tint: #ecfdf3; /* Ultra cozy soft luxury background gold/mint shade */
+  --color-brand-accent: #d8bb79; /* Refined honey sun gold */
+  --color-brand-cream: #fff9e8; /* Super clean light morning fog mist white */
+  --color-brand-tint: #e2f0e4; /* Ultra cozy soft luxury background gold/mint shade */
 }
 
 html {
