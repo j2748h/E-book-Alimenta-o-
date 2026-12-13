@@ -40,7 +40,10 @@ export const Footer: React.FC = () => {
                 <a href="#habitos" className="hover:text-brand-accent transition-colors">Dicas Práticas</a>
               </li>
               <li>
-                <a href="https://saudesemsegredosje.blogspot.com/" className="hover:text-brand-accent transition-colors">Ler o blog</a>
+                <a href="https://saudesemsegredosje.vercel.app/" className="hover:text-brand-accent transition-colors">Ler o blog</a>
+              </li>
+              <li>
+                <a href="#recuperar-acesso" className="hover:text-brand-accent transition-colors">Recuperar acesso ao e-book</a>
               </li>
             </ul>
           </div>
