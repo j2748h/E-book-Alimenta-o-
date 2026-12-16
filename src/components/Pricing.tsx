@@ -22,6 +22,14 @@ export const Pricing: React.FC = () => (
           Acesso após aprovação do pagamento. Garantia de 7 dias.
         </p>
       </div>
+      <section aria-labelledby="beneficios-compra-titulo" className="mt-7 rounded-3xl border border-brand-primary/15 bg-white p-6 text-brand-dark sm:p-8">
+        <h3 id="beneficios-compra-titulo" className="font-display text-xl font-extrabold sm:text-2xl">O que está incluído na compra?</h3>
+        <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed">
+          <li><strong>Pagamento único, sem renovação.</strong> Depois de baixar o PDF, ele fica com você para guardar e reler.</li>
+          <li><strong>Atualizações sem nova cobrança.</strong> Inclui futuras edições do e-book, revisões do plano de 30 dias e novas receitas todos os meses.</li>
+          <li><strong>Grupo privado de compradores.</strong> Um espaço para trocar ideias, tirar dúvidas com outros leitores e sugerir melhorias. Ofertas especiais e cupons podem aparecer no grupo quando estiverem disponíveis.</li>
+        </ul>
+      </section>
       <aside id="recuperar-acesso" aria-labelledby="recuperar-acesso-titulo" className="mt-7 scroll-mt-24 rounded-3xl border border-brand-primary/15 bg-white p-6 text-brand-dark sm:p-8">
         <h3 id="recuperar-acesso-titulo" className="font-display text-xl font-extrabold sm:text-2xl">Já comprou e não achou o acesso?</h3>
         <ol className="mt-3 list-decimal space-y-2 pl-5 text-sm leading-relaxed text-brand-dark">
