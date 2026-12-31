@@ -10,7 +10,8 @@ export const Pricing: React.FC = () => (
         <h2 className="font-display text-3xl font-black tracking-tight sm:text-5xl">Alimentação Inteligente</h2>
         <p className="mt-4 text-emerald-100">PDF de 114 páginas com 30 receitas, 20 exercícios e um plano de 30 dias.</p>
         <div className="my-7 border-y border-white/15 py-5">
-          <p className="text-xs font-bold uppercase tracking-widest text-emerald-200">Preço-base • pagamento único</p>
+          <p className="text-xs font-bold uppercase tracking-widest text-emerald-200">Preço promocional • pagamento único</p>
+          <p className="mt-2 text-sm text-emerald-100">Preço normal: <del>R$ 45,80</del> <span className="ml-2 font-bold text-brand-accent">50% de desconto</span></p>
           <p className="mt-2 font-display text-4xl font-black">R$ 22,90</p>
           <p className="mt-2 text-sm text-emerald-100">Confira o total, as taxas e os descontos disponíveis na Cakto antes de pagar.</p>
         </div>
