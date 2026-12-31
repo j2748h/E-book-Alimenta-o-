@@ -162,7 +162,8 @@ export const Hero: React.FC = () => {
 
               {/* Float Badge: Gold Pricing tag */}
               <div className="absolute -bottom-4 sm:-bottom-6 -right-2 sm:-right-4 bg-brand-accent text-brand-dark font-display font-black shadow-md rounded-2xl p-3 sm:p-4 border-2 border-white transform rotate-3 select-none flex flex-col items-center justify-center">
-                 <span className="text-[9px] sm:text-[10px] text-brand-dark/95 tracking-wider uppercase font-bold leading-none">Preço-base</span>
+                 <span className="text-[9px] sm:text-[10px] text-brand-dark/95 tracking-wider uppercase font-bold leading-none">50% de desconto</span>
+                 <del className="text-[10px] sm:text-xs text-brand-dark/80 mt-1">R$ 45,80</del>
                 <div className="flex items-baseline gap-0.5 mt-0.5">
                   <span className="text-[10px] sm:text-xs font-extrabold">R$</span>
                    <span className="text-xl sm:text-2xl font-black tracking-tight leading-none text-brand-dark">22,90</span>
