@@ -39,7 +39,8 @@ export const StickyButton: React.FC = () => {
             </div>
             
             <div className="flex flex-col mt-0.5">
-              <span className="text-[9px] text-gray-500 leading-none">Preço-base</span>
+              <span className="text-[9px] text-gray-500 leading-none">50% de desconto</span>
+              <del className="text-[10px] text-gray-600 mt-0.5">R$ 45,80</del>
               <div className="flex items-baseline gap-0.5 leading-none mt-0.5">
                 <span className="text-[10px] font-bold text-gray-500">R$</span>
                 <span className="text-xl font-display font-black text-brand-dark tracking-tight">22,90</span>
