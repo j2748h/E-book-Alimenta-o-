@@ -147,7 +147,8 @@ export const WhatYouReceive: React.FC = () => {
                 </div>
                 
                 <h3 className="font-display font-black text-2xl sm:text-3.5xl text-white tracking-tight leading-none">
-                   Preço-base: <span className="text-brand-accent text-3xl sm:text-4xl">R$ 22,90</span>
+                   <span className="block text-sm font-medium text-emerald-100 mb-2">Preço normal: <del>R$ 45,80</del> • 50% de desconto</span>
+                   <span className="text-brand-accent text-3xl sm:text-4xl">R$ 22,90</span>
                 </h3>
                 
                 <p className="text-xs sm:text-sm text-emerald-150/90 leading-relaxed font-medium">
